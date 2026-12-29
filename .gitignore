@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+# Original downloads; the repository uses the copies in data/
+/train-test.csv
+/validation.csv
+/validation-predictions-template.csv
+/december-chart-inputs.csv
+/freight-rate-ml-assessment-1-.pdf
+# Personal recording notes
+/loom_notes.md

@@ -1,0 +1,43 @@
+split,model,MAE,RMSE,median_APE,MAPE,n
+May-Jun,baseline,199.8866,664.4404,5.8636,8.1818,9696
+May-Jun,trees + quote_signal,145.7579,639.1015,2.2389,6.6206,9696
+May-Jun,trees,106.9944,633.5240,1.8971,4.4763,9696
+May-Jun,structured,86.2810,628.4069,1.1143,3.5806,9696
+May-Jun,"structured, no lanes",89.6636,628.7616,1.2541,3.7273,9696
+May-Jun,"structured, no trimming",109.7151,637.5333,1.3922,4.6294,9696
+Aug-Sep,baseline,130.4775,621.3915,3.1414,5.8453,9429
+Aug-Sep,trees + quote_signal,146.6755,622.5610,3.1105,6.6715,9429
+Aug-Sep,trees,87.0787,613.5256,1.3489,3.8246,9429
+Aug-Sep,structured,82.6023,611.1110,1.1364,3.6063,9429
+Aug-Sep,"structured, no lanes",86.3124,611.7070,1.2886,3.7747,9429
+Aug-Sep,"structured, no trimming",112.8068,619.1908,1.7119,4.8948,9429
+Sep-Oct,baseline,136.7250,638.8274,3.1988,6.1505,9523
+Sep-Oct,trees + quote_signal,107.3047,634.3984,1.9246,4.6041,9523
+Sep-Oct,trees,102.7971,633.3499,1.7614,4.5083,9523
+Sep-Oct,structured,87.5025,628.6790,1.1758,3.8766,9523
+Sep-Oct,"structured, no lanes",91.5172,629.8654,1.3179,4.0503,9523
+Sep-Oct,"structured, no trimming",112.0805,637.0175,1.4192,4.9624,9523
+Unseen cities May-Jun,baseline,194.1647,647.3794,5.1119,7.2417,2279
+Unseen cities May-Jun,trees + quote_signal,149.9414,622.4559,2.5517,6.0294,2279
+Unseen cities May-Jun,trees,111.6627,618.8937,1.9493,4.1709,2279
+Unseen cities May-Jun,structured,93.1592,612.1300,1.2677,3.3643,2279
+Unseen cities May-Jun,"structured, no lanes",93.1592,612.1300,1.2677,3.3643,2279
+Unseen cities May-Jun,"structured, no trimming",97.8083,613.3518,1.3965,3.5384,2279
+Unseen cities Aug-Sep,baseline,130.1001,532.5317,3.2408,5.4069,2232
+Unseen cities Aug-Sep,trees + quote_signal,130.8989,531.4658,2.8888,5.5490,2232
+Unseen cities Aug-Sep,trees,87.9398,525.1276,1.4094,3.3059,2232
+Unseen cities Aug-Sep,structured,84.9108,523.9964,1.3141,3.1736,2232
+Unseen cities Aug-Sep,"structured, no lanes",84.9108,523.9964,1.3141,3.1736,2232
+Unseen cities Aug-Sep,"structured, no trimming",98.4667,523.9772,1.9437,3.7524,2232
+Unseen cities Sep-Oct,baseline,126.1230,524.2246,3.2147,6.2865,2277
+Unseen cities Sep-Oct,trees + quote_signal,105.5549,525.2228,2.3599,5.0481,2277
+Unseen cities Sep-Oct,trees,93.5862,522.1269,1.7727,4.6475,2277
+Unseen cities Sep-Oct,structured,81.0226,519.1048,1.3195,4.1189,2277
+Unseen cities Sep-Oct,"structured, no lanes",81.0226,519.1048,1.3195,4.1189,2277
+Unseen cities Sep-Oct,"structured, no trimming",82.2428,519.0599,1.3488,4.1617,2277
+Random 80/20,baseline,149.0917,626.4485,3.6913,6.6548,9550
+Random 80/20,trees + quote_signal,78.6473,608.3672,0.8585,3.4967,9550
+Random 80/20,trees,86.4953,609.2394,1.2683,3.8686,9550
+Random 80/20,structured,81.6738,608.5377,1.0549,3.6393,9550
+Random 80/20,"structured, no lanes",86.2186,609.1171,1.2163,3.8385,9550
+Random 80/20,"structured, no trimming",106.4285,616.2734,1.3121,4.7082,9550
